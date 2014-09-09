@@ -10,11 +10,28 @@ At the start of an event, each team's radio needs to be programmed with a unique
 ####Equipment
 For Cheesy Arena, we used a Cisco AIR-AP1252AG-A-K9 access point and a Cisco Catalyst WS-C3550-24-EMI managed switch. Both of these are end-of-lifed and can be obtained relatively inexpensively from sources such as eBay.
 
-The access point is loaded with Cisco IOS version 15.2. [ap_config.txt](ap_config.txt) in the repo contains the baseline configuration for the AP, while Cheesy Arena configures the specific team SSIDs and WPA keys via Telnet when each match is loaded.
+The access point is loaded with Cisco IOS version 15.2. [ap_config.txt](https://github.com/Team254/cheesy-arena/blob/master/ap_config.txt) in the repo contains the baseline configuration for the AP, while Cheesy Arena configures the specific team SSIDs and WPA keys via Telnet when each match is loaded.
 
-The switch is loaded with Cisco IOS version 12.1. [switch_config.txt](switch_config.txt) in the repo contains the baseline configuration for the switch, while Cheesy Arena configures the specific team VLAN interfaces via Telnet when each match is loaded.
+The switch is loaded with Cisco IOS version 12.1. [switch_config.txt](https://github.com/Team254/cheesy-arena/blob/master/switch_config.txt) in the repo contains the baseline configuration for the switch, while Cheesy Arena configures the specific team VLAN interfaces via Telnet when each match is loaded.
 
 Equivalent results can most likely be obtained with Cisco equipment and IOS versions that are similar but not exactly the same. The important requirements for the AP are that it support at least six VLAN-mapped SSIDs, and for the switch that it support VLANs and inter-VLAN (Layer 3) routing.
+
+####Setup instructions
+1. Obtain a Cisco AIR-AP1252AG-A-K9 access point (or AIR-LAP1252AG-A-K9 with the autonomous firmware)
+
+1. Replace the AP configuration with [ap_config.txt](https://github.com/Team254/cheesy-arena/blob/master/ap_config.txt)
+
+1. Obtain a Cisco Catalyst WS-C3550-24-EMI switch or the equivalent
+1. Replace the switch configuration with [switch_config.txt](https://github.com/Team254/cheesy-arena/blob/master/switch_config.txt)
+1. Configure your Cheesy Arena event with the AP and switch addresses and passwords
+
+        Default AP address: 10.0.0.60
+        Default AP user: cheesyarena
+        Default AP password: 1234Five
+        Default switch address: 10.0.0.61
+        Default switch password: 1234Five
+
+1. Wire the field in accordance with the port map below
 
 ####Switch port map
 The below diagram shows how the ports in the configuration for the Catalyst switch are mapped for use with Cheesy Arena. The colors indicate the color-coding of the Ethernet cable runs to each end of the field, for convenience.
