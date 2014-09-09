@@ -9,3 +9,14 @@ At the start of an event, each team's radio needs to be programmed with a unique
 
 ####Equipment
 For Cheesy Arena, we used a Cisco AIR-AP1252AG-A-K9 access point and a Cisco Catalyst WS-C3550-24-EMI managed switch. Both of these are end-of-lifed and can be obtained relatively inexpensively from sources such as eBay.
+
+The access point is loaded with Cisco IOS version 15.2. [ap_config.txt](ap_config.txt) in the repo contains the baseline configuration for the AP, while Cheesy Arena configures the specific team SSIDs and WPA keys via Telnet when each match is loaded.
+
+The switch is loaded with Cisco IOS version 12.1. [switch_config.txt](switch_config.txt) in the repo contains the baseline configuration for the switch, while Cheesy Arena configures the specific team VLAN interfaces via Telnet when each match is loaded.
+
+Equivalent results can most likely be obtained with Cisco equipment and IOS versions that are similar but not exactly the same. The important requirements for the AP are that it support at least six VLAN-mapped SSIDs, and for the switch that it support VLANs and inter-VLAN (Layer 3) routing.
+
+####Switch port map
+The below diagram shows how the ports in the configuration for the Catalyst switch are mapped for use with Cheesy Arena. The colors indicate the color-coding of the Ethernet cable runs to each end of the field, for convenience.
+
+<img src="https://lh5.googleusercontent.com/q-n5Z9UdqyBhMSDQQQ4AtILa_uYwFabGsZfYfJ-FbdN4BFeUujWub84dXKddjEeJVRkk=w1256-h582" />
