@@ -36,4 +36,4 @@ Equivalent results can most likely be obtained with Cisco equipment and IOS vers
 ####Switch port map
 The below diagram shows how the ports in the configuration for the Catalyst switch are mapped for use with Cheesy Arena. The colors indicate the color-coding of the Ethernet cable runs to each end of the field, for convenience.
 
-<img src="https://lh5.googleusercontent.com/q-n5Z9UdqyBhMSDQQQ4AtILa_uYwFabGsZfYfJ-FbdN4BFeUujWub84dXKddjEeJVRkk=w1256-h582" />
+<img src="http://i.imgur.com/s8gCGXt.png" />
