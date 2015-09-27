@@ -2,14 +2,14 @@ The 2015 FIRST FMS uses dynamic addressing and mDNS; however, the protocol by wh
 
 1. Program the robot radio using the WPA Kiosk, in the same way as during the competition season.
 
-2. Assign the roboRIO a static IP address of 10.xx.yy.2 with a subnet mask of 255.0.0.0. To do this, turn on the robot, tether the driver station or any other computer to the robot radio, and navigate to http://roboRIO-xxyy.local in a browser to open the web configuration interface (where xxyy is the team number). Reboot the robot for the change to take effect.
+1. Assign the roboRIO a static IP address of 10.xx.yy.2 with a subnet mask of 255.0.0.0. To do this, turn on the robot, tether the driver station or any other computer to the robot radio, and navigate to http://roboRIO-xxyy.local in a browser to open the web configuration interface (where xxyy is the team number). Reboot the robot for the change to take effect.
 
-![](http://i.imgur.com/jyImBje.png)
+    ![](http://i.imgur.com/jyImBje.png)
 
-3. Assign the driver station a static IP address of 10.xx.yy.5 with a subnet mask of 255.0.0.0, where xx and yy are the first two and last two digits of the team number.
+1. Assign the driver station a static IP address of 10.xx.yy.5 with a subnet mask of 255.0.0.0, where xx and yy are the first two and last two digits of the team number.
 
-![](http://i.imgur.com/7qYpmB7.png)
+    ![](http://i.imgur.com/7qYpmB7.png)
 
-4. Configure the Driver Station program to use the *'15 DS, '14 FMS* protocol option. This setting is not saved when the Driver Station program is closed, so it will need to be set again after each restart.
+1. Configure the Driver Station program to use the *'15 DS, '14 FMS* protocol option. This setting is not saved when the Driver Station program is closed, so it will need to be set again after each restart.
 
-![](http://i.imgur.com/IjNPVeN.png)
+    ![](http://i.imgur.com/IjNPVeN.png)
