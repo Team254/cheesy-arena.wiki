@@ -1,3 +1,5 @@
+Note: This page is obsolete; Cheesy Arena now implements the 2015 FMS protocol.
+
 The 2015 FIRST FMS uses dynamic addressing and mDNS; however, the protocol by which it does so has not been documented or reverse-engineered. As a result, in order to use Cheesy Arena with the 2015 control system, all teams must assign static IP addresses to their roboRIOs and driver stations. When a team arrives at an event using Cheesy Arena, they should follow these four steps:
 
 1. Program the robot radio using the WPA Kiosk, in the same way as during the competition season.
