@@ -28,7 +28,7 @@ The adhesive-backed 5050 strips are mounted on 1" x 1/8" aluminum bars, and secu
 The LED Strips are connected to the controller box by 20 gauge stranded wire. We use Canare 4S6 speaker cable [[link](http://www.performanceaudio.com/item/canare-4s6-star-quad-speaker-cable-4-x-20-gauge-/533/)]. The LED strips have four conductors: red, green, blue, and +12V. Each cable is soldered to the pads on the end of the LED strip, covered in heat shrink, and strain relieved with zipties to the aluminum bar.
 
 #### Connectors
-For durability, we use 4-pin XLR connectors between the LED/cable assemblies and the controller box. The male (cable) connector is the Neutrik NC4MXX [[link](http://www.mouser.com/ProductDetail/Neutrik/NC4MXX/?qs=sGAEpiMZZMv0W4pxf2HiVxwZWAc2WDw0HhriOsAzeRA%3d)]. The female (PCB) connector is the Neutrik NC4FBH [[link](http://www.mouser.com/ProductDetail/Neutrik/NC4FBH/?qs=sGAEpiMZZMv0W4pxf2HiV9y0EyfHsAgRQKDM4fTWZK0%3d)] ($4 / connector).
+For durability, we use 4-pin XLR connectors between the LED/cable assemblies and the controller box. The male (cable) connector is the Neutrik [NC4MXX](http://www.mouser.com/ProductDetail/Neutrik/NC4MXX/?qs=sGAEpiMZZMv0W4pxf2HiVxwZWAc2WDw0HhriOsAzeRA%3d). The female (PCB) connector is the Neutrik [NC4FBH](http://www.mouser.com/ProductDetail/Neutrik/NC4FBH/?qs=sGAEpiMZZMv0W4pxf2HiV9y0EyfHsAgRQKDM4fTWZK0%3d) ($4 / connector).
 
 ## Pictures
 
