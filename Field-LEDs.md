@@ -1,0 +1,1 @@
+For the 2014 game, Team 254 built a set of custom RGB LED controllers that could be used to control indicator LEDs on the field. These were used for the "hot goal" lights in the 2014 game and the "defense crossing" indicators in the 2016 game. In the 2016 game, an additional LCD monitor is used in place of LEDs to signal tower strength.
