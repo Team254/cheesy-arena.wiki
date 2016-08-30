@@ -1,5 +1,9 @@
 For the 2014 game, Team 254 built a set of custom RGB LED controllers that could be used to control indicator LEDs on the field. These were used for the "hot goal" lights in the 2014 game and the "defense crossing" indicators in the 2016 game. In the 2016 game, an additional LCD monitor is used in place of LEDs to signal tower strength. The LEDs are designed to be inexpensive to produce, and reliable; they are not individually addressable.
 
+_"Hot Goal" lights in 2014:_
+
+![](https://media.team254.com/2016/08/8ec9079b-hotgoal.png)
+
 ## Controller
 We have built three controller boxes, one for each of the red and blue alliances, and a spare. Each takes a 110V power connection and an ethernet connection to Cheesy Arena and has outputs for LEDs.
 
@@ -28,5 +32,6 @@ For durability, we use 4-pin XLR connectors between the LED/cable assemblies and
 
 ## Pictures
 
-Controller PCB with Female XLR Connectors.
+_Controller PCB with Female XLR Connectors:_
+
 ![](https://media.team254.com/2016/08/967c07d2-board.png)
