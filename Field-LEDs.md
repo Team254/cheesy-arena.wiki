@@ -7,6 +7,7 @@ We have built three controller boxes, one for each of the red and blue alliances
 Each controller box contains a TI TM4C1294XL eval board ($20), which contains a microcontroller that can be programmed with an Arduino-like interface, and an ethernet interface. We built a breakout PCB for the microcontroller which takes 12V in, regulates the voltage down for the controller, and provides a connector for the LED controller board.
 
 #### LED Controller
+Each controller box contains a LED controller PCB (picture below). The PCB contains the LED driver chip, driving transistors, and a connector for a communication link to the microcontroller.
 
 #### Power Supply
 Each controller box is powered by a HP 12V Server Power Supply, Model HP 321632-501 ($10). These can be found inexpensively on eBay. After soldering a few pins together (instructions available on the internet), they provide almost 50A of 12V power.
