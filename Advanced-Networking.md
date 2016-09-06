@@ -10,7 +10,7 @@ At the start of an event, each team's radio needs to be programmed with a unique
 ####Equipment
 For Cheesy Arena, we used a Cisco AIR-AP1252AG-A-K9 access point and a Cisco Catalyst WS-C3550-24-EMI managed switch. Both of these are end-of-lifed and can be obtained relatively inexpensively from sources such as eBay.
 
-The access point is loaded with Cisco IOS version 15.2. [ap_config.txt](https://github.com/Team254/cheesy-arena/blob/master/ap_config.txt) in the repo contains the baseline configuration for the AP, while Cheesy Arena configures the specific team SSIDs and WPA keys via Telnet when each match is loaded.
+The access point is loaded with Cisco IOS version 12.4. Note that *version 15.2 will not work* for assigning the roboRIO via DHCP; there is a bug in the later version of the firmware which prevents DHCPOFFER packets from being received. [ap_config.txt](https://github.com/Team254/cheesy-arena/blob/master/ap_config.txt) in the repo contains the baseline configuration for the AP, while Cheesy Arena configures the specific team SSIDs and WPA keys via Telnet when each match is loaded.
 
 The switch is loaded with Cisco IOS version 12.1. [switch_config.txt](https://github.com/Team254/cheesy-arena/blob/master/switch_config.txt) in the repo contains the baseline configuration for the switch, while Cheesy Arena configures the specific team VLAN interfaces via Telnet when each match is loaded.
 
