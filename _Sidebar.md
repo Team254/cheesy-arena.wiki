@@ -2,7 +2,7 @@
 
 Overview
 
-Road Case Setup
+[Road Case Setup](https://github.com/Team254/cheesy-arena/wiki/Road-Case-Setup-Guide)
 
 Field Network Setup
 
