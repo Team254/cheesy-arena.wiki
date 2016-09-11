@@ -12,3 +12,7 @@ Place the road case at the middle of the table with the network switch and AV pa
 ## Road Case Setup
 
 ![](https://media.team254.com/2016/09/905b07a1-ScoringTable.png)
+
+## Computer 2 - Cheesy Arena Computer
+
+The road case contains a Mac Mini computer which runs the Cheesy Arena event server. The server contains a Cheesy Arena installation within a Dropbox folder, so that the database is backed up in case of computer failure. The event database is stored in the "event.db" SQLite file within the Cheesy Arena installation.
