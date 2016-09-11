@@ -16,7 +16,7 @@ Audio Setup
 
 [Webcast](https://github.com/Team254/cheesy-arena/wiki/Webcast)
 
-Field LED Setup
+[Field LED Setup](https://github.com/Team254/cheesy-arena/wiki/Field-LEDs---2016)
 
 Running Cheesy Arena
 
