@@ -6,9 +6,9 @@ Road Case Setup
 
 Field Network Setup
 
-Audio Setup
+Video Setup
 
-Camera Setup
+Audio Setup
 
 [Video Switcher](https://github.com/Team254/cheesy-arena/wiki/Video-Switcher)
 
