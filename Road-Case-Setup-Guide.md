@@ -29,6 +29,8 @@ In the Blackmagic control utility, configure the overlay using the downstream ke
 
 ![](https://media.team254.com/2016/09/984707e2-DSK.png)
 
+#### Webcast Setup
+
 ## Computer 2 - Cheesy Arena Computer
 
 The road case contains a Mac Mini computer which runs the Cheesy Arena event server. The server contains a Cheesy Arena installation within a Dropbox folder, so that the database is backed up in case of computer failure. The event database is stored in the "event.db" SQLite file within the Cheesy Arena installation.
