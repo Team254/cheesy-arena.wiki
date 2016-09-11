@@ -4,6 +4,8 @@ Overview
 
 Road Case Setup
 
+Audio Setup
+
 Camera Setup
 
 Video Switcher
@@ -13,3 +15,7 @@ Video Switcher
 Webcast
 
 Field LED Setup
+
+Running Cheesy Arena
+
+Real Time Scorekeeping & Referee Displays
