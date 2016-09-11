@@ -13,26 +13,4 @@ Place the road case at the middle of the table with the network switch and AV pa
 
 ![](https://media.team254.com/2016/09/905b07a1-ScoringTable.png)
 
-## Computer 1 - Video Switcher
-
-The video switcher computer is setup with two video outputs. The left output connects to the left monitor on the desk, and the right output connects to input 1 of the switcher. The computer runs an application (Edgecase) which restricts the mouse from moving between displays unless the ctrl key is held.
-
-#### Switcher Control Utility
-
-Open the switcher control utility with the red icon on the dock.
-
-![](https://media.team254.com/2016/09/988407ec-1.png)
-
-![](https://media.team254.com/2016/09/98a107ee-2.png)
-
-
-
-#### Webcast Setup
-
-## Computer 2 - Cheesy Arena Computer
-
-The road case contains a Mac Mini computer which runs the Cheesy Arena event server. The server contains a Cheesy Arena installation within a Dropbox folder, so that the database is backed up in case of computer failure. The event database is stored in the "event.db" SQLite file within the Cheesy Arena installation.
-
-#### Video Playback
-
-Computer 2's second video output is connected to Input 4 of the Video Switcher and can be used for video playback during event ceremonies. To setup a video, switch the Auxiliary monitor to display input 4 using the physical buttons on the front of the switcher. 
+![](https://media.team254.com/2016/09/988107df-Case.png)
