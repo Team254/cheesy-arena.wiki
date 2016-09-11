@@ -14,7 +14,7 @@ Audio Setup
 
 [Audience Display](https://github.com/Team254/cheesy-arena/wiki/Audience-Display)
 
-Webcast
+[Webcast](https://github.com/Team254/cheesy-arena/wiki/Webcast)
 
 Field LED Setup
 
