@@ -21,3 +21,7 @@ Audio Setup
 [Running Cheesy Arena](https://github.com/Team254/cheesy-arena/wiki/Running-Cheesy-Arena-in-the-Road-Case)
 
 Real Time Scorekeeping & Referee Displays
+
+---
+
+Teardown and Packing
