@@ -22,6 +22,4 @@ Audio Setup
 
 Real Time Scorekeeping & Referee Displays
 
----
-
 Teardown and Packing
