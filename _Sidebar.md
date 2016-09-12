@@ -22,4 +22,4 @@ Audio Setup
 
 Real Time Scorekeeping & Referee Displays
 
-Teardown and Packing
+[Teardown and Packing](https://github.com/Team254/cheesy-arena/wiki/Equipment-Teardown)
