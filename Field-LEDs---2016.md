@@ -6,7 +6,7 @@ Install each LED controller just outside the field border next to a row of defen
 
 ![](https://media.team254.com/2016/09/989607e6-Box.png)
 
-![](https://camo.githubusercontent.com/eecfed8889f84377ab25c96574ae22fb4cb527e5/687474703a2f2f692e696d6775722e636f6d2f733867434758742e706e67)
+![](http://i.imgur.com/s8gCGXt.png)
 
 Each controller has a unique IP address and port, printed on the box (10.0.100.81, 10.0.100.82 or 10.0.100.83, port 9000). Enter the IP addresses for the controllers into the setup page of Cheesy Arena.
 
