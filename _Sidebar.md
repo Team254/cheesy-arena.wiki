@@ -2,7 +2,7 @@
 
 [Overview](https://github.com/Team254/cheesy-arena/wiki/Road-Case-Overview)
 
-[Road Case Information](https://github.com/Team254/cheesy-arena/wiki/Road-Case-Setup-Guide)
+[Road Case Information](https://github.com/Team254/cheesy-arena/wiki/Road-Case-Information)
 
 [Road Case Detailed Setup Instructions](https://github.com/Team254/cheesy-arena/wiki/Road-Case-Detailed-Setup-Instructions)
 
