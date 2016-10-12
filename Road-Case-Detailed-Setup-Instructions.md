@@ -20,7 +20,7 @@
     1. Connect the Teradek receiver to the “Teradek Wireless Video RX Power Adapter” cable
     2. Connect the HDMI output on the Teradek receiver to the “IN 2” HDMI input on the back of the AV rack
     3. For optimal quality, place the Teradek receiver on top of the rack or in line of sight of the transmitter. If possible, a tripod stand will be very beneficial.
-    **4. Twist the transmitter/receiver such that the Teradek transmitter and receiver are parallel to each other. Make sure no people are in between the line of sight of both.**
+    4. **Twist the transmitter/receiver such that the Teradek transmitter and receiver are parallel to each other. Make sure no people are in between the line of sight of both.**
 11. Connect video outputs from cameras to the AV switcher (connectors on back of the AV rack)
     1. Teradek receiver (should be already plugged in): IN 2 (HDMI)
     2. Full-field camera: IN 6 (SDI)
