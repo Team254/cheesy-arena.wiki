@@ -59,8 +59,7 @@ If you have any questions, please contact Nick Eyre, Maxwell Yun, or Travis Covi
     * On the “Cheesy Arena” computer, load up the desired video file in QuickTime. Drag the video to the right display (on Video Playback).  
      It can help to set the ‘Auxiliary’ monitor to display Source 4 (the second monitor for the Cheesy Arena computer) using the buttons on the switcher or the software.
     * RECOMMENDED: Change the transition style to “DIP.” In the right panel, select “Color Generators,” and make the luminosity 0 (for black). This is in effect a dip to black transition.
-    * Load the “Video Playback (4)” input in Preview.
-
+    * Load the “Video Playback (4)” input in Preview.  
       **Make sure the video application is selected on the Cheesy Arena computer!**
     * When ready, hit “enter.” on the switcher keyboard. At the same time, hit the spacebar on the “Cheesy Arena” computer keyboard. The video should play on the program output.
 4. Setting direct cut or change preview
