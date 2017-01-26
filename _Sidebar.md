@@ -6,7 +6,7 @@
 
 [Road Case Detailed Setup Instructions](https://github.com/Team254/cheesy-arena/wiki/Road-Case-Detailed-Setup-Instructions)
 
-Field Network Setup
+[Field Network Setup](https://github.com/Team254/cheesy-arena/wiki/Field-Network-Setup)
 
 Video Setup
 
