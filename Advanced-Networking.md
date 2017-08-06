@@ -33,6 +33,6 @@ While only the Linksys AP model noted above is known to work well with the Open 
 1. Wire the field in accordance with the port map below
 
 #### Switch port map
-The below diagram shows how the ports in the configuration for the Catalyst switch are mapped for use with Cheesy Arena. The colors indicate the color-coding of the Ethernet cable runs to each end of the field, for convenience.
+The below diagram shows how the ports in the configuration for the switch and access point are mapped for use with Cheesy Arena. The colors indicate the color-coding of the Ethernet cable runs to each end of the field, for convenience.
 
-<img src="http://i.imgur.com/XW6GhFK.png" />
+<img src="http://i.imgur.com/qrg3SE2.png" />
