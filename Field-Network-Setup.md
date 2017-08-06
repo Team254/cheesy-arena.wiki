@@ -12,7 +12,7 @@ To begin, you'll want to start by taking out the following colored Ethernet cabl
 
 These lengths should be enough to run from the switch in the road case to each station and display if your road case is aligned with the center of the field. If you have your road case/scoring table offset to the center, you may need to use female to female Ethernet connectors and a 25'-50' cable to make sure each cable reaches the station. These can be found in the "Short Ethernet" and "Long Ethernet" totes. Plug each cable in following this guide:
 
-![](https://camo.githubusercontent.com/eecfed8889f84377ab25c96574ae22fb4cb527e5/687474703a2f2f692e696d6775722e636f6d2f733867434758742e706e67)
+![](http://i.imgur.com/qrg3SE2.png)
 
 Run the cables to the following locations, making sure that they are plugged into the correct station:
 
@@ -28,7 +28,7 @@ Take the blue cables and run them up and over to the display for station 2 (or w
 
 ### Access Point Cabling
 
-Take the Cisco access point out of the road case drawer. Assemble the AP by screwing in the six antennas, making sure the blue dots face outward. Plug in the AP to the power supply cable located inside the back of the road case. Take a shorter (~5') Ethernet cord from the "Short Ethernet" tote and plug it in to the port on the underside of the AP. Ensure you plug it in to the port not labeled "Console", as the console port is a serial connection for administration of the AP. Next, take out one of the Cisco GBIC cards and plug it in to the GBIC port labeled "1" on the Cisco switch. Plug the Ethernet cord from the AP into this and place the AP on top of the road case.
+Take the Linksys access point out of the road case drawer. Plug in the AP to the power supply cable located inside the back of the road case. Take a shorter (~5') Ethernet cord from the "Short Ethernet" tote and plug it in to the "Internet" port on the back of the AP. Plug the other end into the "VLAN Trunk" port on the switch and place the AP on top of the road case.
 
 ### Scoring Laptops, Field Computers, and Mobile Devices
 
@@ -40,10 +40,10 @@ Please note that none of these devices come with the Cheesy Arena package, so ea
 
 The road case should already be configured for advanced networking with the included hardware. If something isn't working or is wrong, ensure the configuration is the following:
 
-    Default AP address: 10.0.0.60  
-    Default AP user: cheesyarena  
-    Default AP password: 1234Five  
-    Default switch address: 10.0.0.61  
+    Default AP address: 10.0.100.3
+    Default AP user: cheesyarena
+    Default AP password: 1234Five
+    Default switch address: 10.0.100.2
     Default switch password: 1234Five
 
 For field lighting, enter the IP addresses and ports for the respective sides of the field in the respective boxes.
