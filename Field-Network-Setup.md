@@ -41,7 +41,7 @@ Please note that none of these devices come with the Cheesy Arena package, so ea
 The road case should already be configured for advanced networking with the included hardware. If something isn't working or is wrong, ensure the configuration is the following:
 
     Default AP address: 10.0.100.3
-    Default AP user: cheesyarena
+    Default AP user: root
     Default AP password: 1234Five
     Default switch address: 10.0.100.2
     Default switch password: 1234Five
