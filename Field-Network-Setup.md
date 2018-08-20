@@ -12,7 +12,7 @@ To begin, you'll want to start by taking out the following colored Ethernet cabl
 
 These lengths should be enough to run from the switch in the road case to each station and display if your road case is aligned with the center of the field. If you have your road case/scoring table offset to the center, you may need to use female to female Ethernet connectors and a 25'-50' cable to make sure each cable reaches the station. These can be found in the "Short Ethernet" and "Long Ethernet" totes. Plug each cable in following this guide:
 
-![](http://i.imgur.com/qrg3SE2.png)
+![](https://i.imgur.com/hI3sdvR.png)
 
 Run the cables to the following locations, making sure that they are plugged into the correct station:
 
