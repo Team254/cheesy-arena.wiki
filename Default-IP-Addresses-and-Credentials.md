@@ -1,0 +1,22 @@
+This page contains the default IP addresses, usernames, and passwords for all components that travel with the Cheesy Arena road case.
+
+Component|Location|IP Address|Username|Password
+---|---|---|---|---
+Router|Road case|10.0.100.1|ubnt|ubnt
+Switch|Road case|10.0.100.2||1234Five
+Primary access point|Road case drawer|10.0.100.3|root|1234Five
+Spare access point||10.0.100.4|root|1234Five
+PLC|Scoring table cabinet|10.0.100.40||
+Red PLC ArmorBlock|Red alliance station cabinet|10.0.100.41||
+Red network switch|Red alliance station cabinet|10.0.100.45||
+Blue PLC ArmorBlock|Blue alliance station cabinet|10.0.100.42||
+Blue network switch|Blue alliance station cabinet|10.0.100.46||
+Scale/Switch PLC ArmorBlock|Scale cabinet|10.0.100.43||
+Red Vault PLC ArmorBlock|Red Vault|10.0.100.120||
+Blue Vault PLC ArmorBlock|Blue Vault|10.0.100.114||
+Scale LED controller (Advatek)|Scale|10.0.100.31||
+Red Switch LED controller (Advatek)|Red Switch|10.0.100.32||
+Blue Switch LED controller (Advatek)|Blue Switch|10.0.100.33||
+Spare LED controller (Advatek)||10.0.100.34||
+Red Vault LED controller (Philips Color Kinetics, NorCal field)|Red Vault|10.0.100.35||
+Blue Vault LED controller (Philips Color Kinetics, NorCal field)|Blue Vault|10.0.100.36||
