@@ -20,3 +20,4 @@ Blue Switch LED controller (Advatek)|Blue Switch|10.0.100.33||
 Spare LED controller (Advatek)||10.0.100.34||
 Red Vault LED controller (Philips Color Kinetics, NorCal field)|Red Vault|10.0.100.35||
 Blue Vault LED controller (Philips Color Kinetics, NorCal field)|Blue Vault|10.0.100.36||
+Raspberry Pi||Using DHCP|pi|1234Five
