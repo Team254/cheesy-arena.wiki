@@ -1,6 +1,6 @@
 If using advanced network security at your event, teams can program their robot radios using the same utility that is used at official FRC events. Note that this is different from the configuration utility provided to teams for home use; you can obtain a copy only by reaching out to the FTA supporting your event.
 
-Usage instructions
+### Usage instructions
 1. Ensure advanced network security is enabled in the Cheesy Arena `Setup -> Settings` page.
 1. Ensure WPA keys have been generated for all teams on the `Setup -> Team List` page.
 1. Download the WPA key file using `Report -> WPA Keys`.
