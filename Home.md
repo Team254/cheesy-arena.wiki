@@ -4,7 +4,7 @@ Feel free to edit this documentation if you have used Cheesy Arena and/or the Te
 
 ## Table of Contents
 ### General reading
-* [Advanced Networking](Advanced-Networking)
+* [Advanced Networking Concepts](Advanced-Networking-Concepts)
 * [Configuring Static IPs for Teams](Configuring-Static-IPs-for-Teams)
 ### Equipment setup (if not renting from Team 254)
 ### Field setup and wiring
