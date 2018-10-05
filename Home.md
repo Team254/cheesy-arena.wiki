@@ -6,6 +6,7 @@ Feel free to edit this documentation if you have used Cheesy Arena and/or the Te
 ### General reading
 * [Advanced Networking Concepts](Advanced-Networking-Concepts)
 ### Equipment setup (if not renting from Team 254)
+* [Configuring New Networking Equipment](Configuring-New-Networking-Equipment)
 ### Field setup and wiring
 * [Field Network Setup](Field-Network-Setup)
 * [LED Setup and Testing](LED-Setup-and-Testing)
