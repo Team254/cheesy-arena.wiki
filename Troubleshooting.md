@@ -1,7 +1,7 @@
 This page contains common problems and their solutions.
 
 ### Some/all driver stations are connected, but no robots are connected even after waiting a long time
-The field access point might not have successfully been configured by Cheesy Arena (it is prone to crashing or sometimes reverting to older configurations). Verify that this is the case using the AP's wireless status page at http://10.0.100.3/wireless. If the SSIDs there don't match the teams on the field, in order of Red 1-3 then Blue 1-3, then the configuration is not correct.
+The field access point might not have successfully been configured by Cheesy Arena (it is prone to crashing or sometimes reverting to older configurations). Verify that this is the case using the AP's wireless status page at http://10.0.100.3/cgi-bin/luci/admin/network/wireless. If the SSIDs there don't match the teams on the field, in order of Red 1-3 then Blue 1-3, then the configuration is not correct.
 
 If experiencing this issue for a scheduled practice/qualification/playoff match, resolve this issue by loading the test match, then reloading the scheduled match. If experiencing this issue for a test match, change one of the team numbers, de-focus the field, then change it back. Use the AP web interface to verify that the configuration is now correct.
 
