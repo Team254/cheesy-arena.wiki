@@ -12,3 +12,16 @@ Each Switch or Scale LED set consists of the following elements:
 The Vault LEDs and controller come already installed in the vault top. Each vault is supplied with power and Ethernet from the nearby alliance station.
 
 Two LED strips, mounted one above the other for added brightness, are used for each Switch/Scale plate. Those on the scoring table side are plugged into the two ports on the front of the PixLite controller, and those on the opposite side are plugged into the two ports on the back. Each controller is supplied with power, and Ethernet from the field network (VLAN 100), which is routed from the scoring table to the Scale, and from there out to each Switch.
+
+### Configuration
+The Advatek LED controllers and Vault Tops that travel with the Cheesy Arena road case have already been configured to the default IP addresses; however, if it necessary to reconfigure them or discover/set their IP addresses, do the following:
+
+**Advatek**: Use the [Advatek Assistant](http://www.advateklights.com/resources/download-info/advatek-assistant/) (pre-installed on the Cheesy Arena computer in the road case) to set the following settings:
+* LED type: WS2812B
+* Number of LEDs per string: 150
+* Port 1: DMX universe 1, 0-149
+* Port 2: DMX universe 1, 0-149
+* Port 3: DMX universe 2, 0-149
+* Port 4: DMX universe 2, 0-149
+
+**Philips**: Use [QuickPlay Pro](http://www.colorkinetics.com/support/addressing/) (pre-installed on the Cheesy Arena computer in the road case) to discover the IP address; no setting changes should be necessary.
