@@ -22,11 +22,9 @@ The road case contains two computers:
 
 Four monitors are connected (via HDMI) to the road case. From left to right:
 
+1. Cheesy Arena Computer
+1. Auxiliary Video Output
 1. Video Switcher / Overlay Computer
 1. Video Switcher Multiview
-1. Auxiliary Video Output
-1. Cheesy Arena Computer
 
 Two sets of wireless keyboards & mice are used to control the two computers. Note that both computers are configured with two video outputs - the auxiliary video output can be switched to view the second output from either of the computers.
-
-![](https://media.team254.com/2016/09/905b07a1-ScoringTable.png)
