@@ -25,7 +25,7 @@
 16. More instructions can be found in the Cheesy Arena Wiki page: https://github.com/Team254/cheesy-arena/wiki
 If you have any questions, please contact Nick Eyre, Maxwell Yun, or Travis Covington.
 
-#Good to know
+# Good to know
 1. Familiarize yourself with preview-program editing
     * This is operated by switching between the “Preview” and “Program” views. The “Program” view is what will be fed to the projector, webcast, displays, etc. The “Preview” view allows you to load up a video source.
     * The Preview and Program displays as well as the eight inputs are displayed on the Multiview monitor. On the inputs, if the input is surrounded by a red box, the input is on the Program output and should not be altered. If the input is surrounded by a green box, the input is on the Preview display and is ready for your edit.
