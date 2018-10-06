@@ -1,4 +1,4 @@
-#Setup
+# Setup
 1. Plug in the UPS electrical cable (male power connector) to power
 2. Press the Power button on the UPS (front of the AV rack, bottom, inside the plastic cover)
 3. Turn on the two Mac Minis by pressing the two power buttons on the front center of the AV rack
