@@ -1,5 +1,8 @@
 # Networking Setup
 
+### Connecting the Road Case (For 254-Owned Gear)
+Connect an ethernet cable to the internet in port on the patch panel. Plug the green cable hanging near the top of the box into a general use port on the top of the main Cisco switch. This connects the devices in the road case to the field switch. This green cord needs to be removed to close the lid.
+
 ### Long cable runs
 Run one Ethernet cable from the scoring table to each alliance station. The scoring table end should be plugged into the switch port labelled "Red" or "Blue SCC VLAN Trunk" on the diagram below, and the alliance station end should be plugged into the port labelled "Uplink" on the station cabinet.
 
