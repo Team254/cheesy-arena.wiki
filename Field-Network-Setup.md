@@ -1,10 +1,5 @@
 # Networking Setup
 
-### Connecting the Road Case (For 254-Owned Gear)
-Connect an ethernet cable from a network jack in the venue to the internet in port on the patch panel. Plug the green cable hanging near the top of the box into a general use port on the top of the main Cisco switch. This connects the devices in the road case to the field switch. This green cord needs to be removed to close the lid.
-
-Note that the road case contains a router to isolate the field network from the venue network, and prevent IP address conflicts and unauthorized access to Cheesy Arena from elsewhere on the network.
-
 ### Long cable runs
 Run one Ethernet cable from the scoring table to each alliance station. The scoring table end should be plugged into the switch port labelled "Red" or "Blue SCC VLAN Trunk" on the diagram below, and the alliance station end should be plugged into the port labelled "Uplink" on the station cabinet.
 
@@ -18,6 +13,8 @@ Take the Linksys access point out of the road case drawer. Plug the AP's power s
 1. The dangling green cord inside the road case should be plugged into the "Event Server" port on the switch
 1. From the "AP VLAN Trunk" port on the switch to the "AP VLAN Trunk" port on the field access point
 1. Any auxiliary devices (referee panel, scoring panels, display laptops or Raspberry Pis, etc.) should be plugged into the "General Use" ports on the switch
+
+Note that the road case contains a router to isolate the field network from the venue network, and prevent IP address conflicts and unauthorized access to Cheesy Arena from elsewhere on the network.
 
 ### Alliance station cabling
 1. From the cabinet dedicated team ports to each team station (14' black cable for Stations 1 and 3, 10' black cable for Station 2)
