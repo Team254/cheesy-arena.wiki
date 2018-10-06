@@ -8,4 +8,4 @@ If experiencing this issue for a scheduled practice/qualification/playoff match,
 ### Cheesy Arena crashes with a long error message that includes one or more stack traces (i.e. a Golang panic)
 This may be due to a bug or a race condition. Resolve this issue by restarting Cheesy Arena. After it restarts, you may need to:
 * Refresh the Match Play screen to sync with the server, and reload whatever match was loaded previously.
-* Re-enter the "admin" and "reader" passwords (if configured) on any panels or displays, on the same computer or on a remote device, before they will work again.
+* Re-enter the "admin" and "reader" passwords (if configured) on any panels or displays, on the same computer or on a remote device, before they will work again. Note to do this before starting the match, especially on the referee and realtime scoring computers.
