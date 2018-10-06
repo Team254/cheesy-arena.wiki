@@ -15,7 +15,7 @@
     3. Connect the access point Ethernet port switch.
 7. Connect the “Audio Output” RCA connectors to one of the audio mixer inputs.
 8. Connect one of the audio outputs from the mixer to the “Audio Input From Mixer” RCA connectors (for audio to the webcast stream).
-9. Turn on the Teradek VidiU video streamer (in back of AV rack, slide switch on back) and enter streaming settings
+9. Setup webcast streaming. [Link](https://github.com/Team254/cheesy-arena/wiki/Webcast)
 10. Connect video outputs from cameras to the AV switcher (connectors on back of the AV rack). Note that SDI cables work best for long runs. HDMI - SDI converters are in the drawer.
 11. Driver stations, driver station display Ethernet- See: https://github.com/Team254/cheesy-arena/wiki/Advanced-Networking
 12. Headphone Monitor Amp- This is for monitoring the webcast audio levels. (Optional)
