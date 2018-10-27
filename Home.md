@@ -13,7 +13,7 @@ Feel free to edit this documentation if you have used Cheesy Arena and/or the Te
 ### Configuring Cheesy Arena
 * [Default IP Addresses and Credentials](Default-IP-Addresses-and-Credentials)
 * [Configuring Cheesy Arena Settings](Configuring-Cheesy-Arena-Settings)
-* [Fixing Avatars for Overlay](Fixing-Avatars-for-Overlay)
+* [Fixing Logos and Avatars for Overlay](Fixing-Logos-and-Avatars-for-Overlay)
 * [SSH Tunneling for Remote Displays](SSH-Tunneling-for-Remote-Displays)
 * [Audience Display](Audience-Display)
 * [Raspberry Pi Displays](Raspberry-Pi-Displays)
