@@ -6,7 +6,7 @@ Router|Road case|10.0.100.1|ubnt|ubnt
 Switch|Road case|10.0.100.2||1234Five
 Primary access point|Road case drawer|10.0.100.3|root|1234Five
 Spare access point||10.0.100.4|root|1234Five
-Field network access point||10.0.100.6||1234Five
+Admin network access point||10.0.100.6||1234Five
 PLC|Scoring table cabinet|10.0.100.40||
 Red PLC ArmorBlock|Red alliance station cabinet|10.0.100.41||
 Red network switch|Red alliance station cabinet|10.0.100.45||
