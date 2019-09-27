@@ -3,7 +3,7 @@
 ### Long cable runs
 Run one Ethernet cable from the scoring table to each alliance station. The scoring table end should be plugged into the switch port labelled "Red" or "Blue SCC VLAN Trunk" on the diagram below, and the alliance station end should be plugged into the port labelled "Uplink" on the station cabinet.
 
-![](https://i.imgur.com/87aivjF.png)
+![](https://i.imgur.com/cHIdAZo.png)
 
 ### Field access point
 Take the Linksys access point out of the road case drawer. Plug the AP's power supply in to the power strip from the road case to ensure it is on UPS power. Place the AP on top of the road case.
