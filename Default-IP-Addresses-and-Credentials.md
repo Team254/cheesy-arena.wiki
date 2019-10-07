@@ -7,12 +7,18 @@ Switch|Road case|10.0.100.2||1234Five
 Primary access point|Road case drawer|10.0.100.3|root|1234Five
 Spare access point||10.0.100.4|root|1234Five
 Admin network access point||10.0.100.6||1234Five
-PLC|Scoring table cabinet|10.0.100.40||
+PLC Cabinet|Scoring table cabinet|10.0.100.40||
 Red PLC ArmorBlock|Red alliance station cabinet|10.0.100.41||
-Red network switch|Red alliance station cabinet|10.0.100.45||
+Red Allen-Bradley network switch|Red alliance station cabinet|10.0.100.45||
+Red Netgear switch (So Cal)|Red alliance station cabinet|10.0.100.48
 Blue PLC ArmorBlock|Blue alliance station cabinet|10.0.100.42||
-Blue network switch|Blue alliance station cabinet|10.0.100.46||
-Scale/Switch PLC ArmorBlock|Scale cabinet|10.0.100.43||
+Blue Allen-Bradley network switch|Blue alliance station cabinet|10.0.100.46||
+Blue Netgear switch (So Cal)|Blue alliance station cabinet|10.0.100.49
+ACC Red PLC ArmorBlock|Red Aux Control Cabinet|10.0.100.43||
+ACC Blue PLC ArmorBlock|Blue Aux Control Cabinet|10.0.100.44||
+Meraki AP (Air Marshal)||10.0.100.60|Contact FTA|Contact FTA
+Raspberry Pi||Using DHCP|pi|1234Five
+||
 Red Vault PLC ArmorBlock|Red Vault|10.0.100.120||
 Blue Vault PLC ArmorBlock|Blue Vault|10.0.100.114||
 Scale LED controller (Advatek)|Scale|10.0.100.31||
@@ -21,5 +27,3 @@ Blue Switch LED controller (Advatek)|Blue Switch|10.0.100.33||
 Spare LED controller (Advatek)||10.0.100.34||
 Red Vault LED controller (Philips Color Kinetics, NorCal field)|Red Vault|10.0.100.35||
 Blue Vault LED controller (Philips Color Kinetics, NorCal field)|Blue Vault|10.0.100.36||
-Meraki AP (Air Marshal)||10.0.100.60|Contact FTA|Contact FTA
-Raspberry Pi||Using DHCP|pi|1234Five
