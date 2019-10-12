@@ -6,7 +6,10 @@ Router|Road case|10.0.100.1|ubnt|ubnt
 Switch|Road case|10.0.100.2||1234Five
 Primary access point|Road case drawer|10.0.100.3|root|1234Five
 Spare access point||10.0.100.4|root|1234Five
+FMS|Road case|10.0.100.5||
 Admin network access point||10.0.100.6||1234Five
+AV Computer|Road case|10.0.100.7||
+Reserved for PLC maintenance||10.0.100.39||
 PLC Cabinet|Scoring table cabinet|10.0.100.40||
 Red PLC ArmorBlock|Red alliance station cabinet|10.0.100.41||
 Red Allen-Bradley network switch|Red alliance station cabinet|10.0.100.45||
@@ -17,6 +20,10 @@ Blue Netgear switch (So Cal)|Blue alliance station cabinet|10.0.100.49
 ACC Red PLC ArmorBlock|Red Aux Control Cabinet|10.0.100.43||
 ACC Blue PLC ArmorBlock|Blue Aux Control Cabinet|10.0.100.44||
 Meraki AP (Air Marshal)||10.0.100.60|Contact FTA|Contact FTA
+Reserved||10.0.100.69||
+AJA HELO (A/V)|Road case|10.0.100.96||
+VidiU Pro (A/V)|Road case|10.0.100.97||
+ATEM|Road case|10.0.100.99||
 Raspberry Pi||Using DHCP|pi|1234Five
 ||
 Red Vault PLC ArmorBlock|Red Vault|10.0.100.120||
