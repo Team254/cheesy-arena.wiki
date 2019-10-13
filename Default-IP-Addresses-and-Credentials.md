@@ -13,13 +13,13 @@ Reserved for PLC maintenance||10.0.100.39||
 PLC Cabinet|Scoring table cabinet|10.0.100.40||
 Red PLC ArmorBlock|Red alliance station cabinet|10.0.100.41||
 Red Allen-Bradley network switch|Red alliance station cabinet|10.0.100.45||
-Red Netgear switch (So Cal)|Red alliance station cabinet|10.0.100.48
 Blue PLC ArmorBlock|Blue alliance station cabinet|10.0.100.42||
 Blue Allen-Bradley network switch|Blue alliance station cabinet|10.0.100.46||
-Blue Netgear switch (So Cal)|Blue alliance station cabinet|10.0.100.49
 ACC Red PLC ArmorBlock|Red Aux Control Cabinet|10.0.100.43||
 ACC Blue PLC ArmorBlock|Blue Aux Control Cabinet|10.0.100.44||
 Meraki AP (Air Marshal)||10.0.100.60|Contact FTA|Contact FTA
+Red Netgear switch (SoCal)|Red alliance station cabinet|10.0.100.61
+Blue Netgear switch (SoCal)|Blue alliance station cabinet|10.0.100.62
 Reserved||10.0.100.69||
 RED Intel NUC Alliance Station Displays||10.0.100.90|Team254|
 BLUE Intel NUC Alliance Station Displays||10.0.100.91|Team254|
