@@ -17,7 +17,7 @@
 8. Connect one of the audio outputs from the mixer to the “Audio Input From Mixer” RCA connectors (for audio to the webcast stream).
 9. Setup webcast streaming. [Link](https://github.com/Team254/cheesy-arena/wiki/Webcast)
 10. Connect video outputs from cameras to the AV switcher (connectors on back of the AV rack). Note that SDI cables work best for long runs. HDMI - SDI converters are in the drawer.
-11. Driver stations, driver station display Ethernet- See: https://github.com/Team254/cheesy-arena/wiki/Advanced-Networking
+11. Driver stations, driver station display Ethernet- See: https://github.com/Team254/cheesy-arena/wiki/Advanced-Networking-Concepts
 12. Headphone Monitor Amp- This is for monitoring the webcast audio levels. (Optional)
 13. Make sure ATEM Production Studio app is open on the Video Switcher computer.
 14. Start Cheesy Arena on the Cheesy Arena computer.
