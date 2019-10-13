@@ -21,8 +21,8 @@ ACC Red PLC ArmorBlock|Red Aux Control Cabinet|10.0.100.43||
 ACC Blue PLC ArmorBlock|Blue Aux Control Cabinet|10.0.100.44||
 Meraki AP (Air Marshal)||10.0.100.60|Contact FTA|Contact FTA
 Reserved||10.0.100.69||
-RED Intel NUC Alliance Station Displays||10.0.100.90|Team 254|
-BLUE Intel NUC Alliance Station Displays||10.0.100.91|Team 254|
+RED Intel NUC Alliance Station Displays||10.0.100.90|Team254|
+BLUE Intel NUC Alliance Station Displays||10.0.100.91|Team254|
 AJA HELO (A/V)|Road case|10.0.100.96||
 VidiU Pro (A/V)|Road case|10.0.100.97||
 ATEM|Road case|10.0.100.99||
