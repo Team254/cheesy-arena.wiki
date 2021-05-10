@@ -6,6 +6,9 @@ You can run a scrimmage or offseason event with any off-the-shelf WiFi router; a
 1. Configure any SSID and WPA key on the router, and connect all driver stations to Ethernet ports on the same physical network.
 1. Read [this guide from WPI](https://docs.wpilib.org/en/stable/docs/software/driverstation/programming-radios-for-fms-offseason.html) on how to set up the FRC Radio Configuration Utility to program robot radios at such an event.
 1. Ensure the Cheesy Arena server is configured to have a static IP address of 10.0.100.5.
+1. You must assign the driver station a static IP address 10.xx.yy.5 with a subnet mask of 255.0.0.0.  Detailed instructions are found [here](https://github.com/Team254/cheesy-arena/wiki/Configuring-Static-IPs-for-Teams).
+
+_Note: chances are your WiFi router/AP won’t have enough ports to connect everything so you’ll want an unmanaged switch.  We used [this one](https://www.amazon.com/TRENDnet-Unmanaged-Switching-Protection-TEG-S80G/dp/B001QUA6RA) without any issues._
 
 ### Advanced networking
 Two specific pieces of networking equipment are needed to implement the setup described in [Advanced Networking Concepts](Advanced-Networking-Concepts):
