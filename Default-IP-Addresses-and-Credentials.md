@@ -21,8 +21,8 @@ Meraki AP (Air Marshal)||10.0.100.60|Contact FTA|Contact FTA
 Red Netgear switch (SoCal)|Red alliance station cabinet|10.0.100.61
 Blue Netgear switch (SoCal)|Blue alliance station cabinet|10.0.100.62
 Reserved||10.0.100.69||
-RED Intel NUC Alliance Station Displays||10.0.100.90|Team254|
-BLUE Intel NUC Alliance Station Displays||10.0.100.91|Team254|
+RED Intel NUC Alliance Station Displays||10.0.100.90|Admin|1234Five
+BLUE Intel NUC Alliance Station Displays||10.0.100.91|Admin|1234Five
 AJA HELO (A/V)|Road case|10.0.100.96||
 VidiU Pro (A/V)|Road case|10.0.100.97||
 ATEM|Road case|10.0.100.99||
