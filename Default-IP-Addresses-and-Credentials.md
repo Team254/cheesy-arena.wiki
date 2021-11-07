@@ -8,7 +8,6 @@ Primary access point|Road case drawer|10.0.100.3|root|1234Five
 Spare access point||10.0.100.4|root|1234Five
 FMS|Road case|10.0.100.5||
 Admin network access point||10.0.100.6||1234Five
-AV Computer|Road case|10.0.100.7||
 Reserved for PLC maintenance||10.0.100.39||
 PLC Cabinet|Scoring table cabinet|10.0.100.40||
 Red PLC ArmorBlock|Red alliance station cabinet|10.0.100.41||
@@ -24,6 +23,7 @@ Reserved||10.0.100.69||
 RED Intel NUC Alliance Station Displays||10.0.100.90|Admin|1234Five
 BLUE Intel NUC Alliance Station Displays||10.0.100.91|Admin|1234Five
 AJA HELO (A/V)|Road case|10.0.100.96||
+AV Computer|Road case|10.0.100.98||
 VidiU Pro (A/V)|Road case|10.0.100.97||
 ATEM|Road case|10.0.100.99||
 Raspberry Pi||Using DHCP|pi|1234Five
