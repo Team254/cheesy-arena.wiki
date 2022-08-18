@@ -2,7 +2,7 @@ If you plan to run an event using Cheesy Arena and your own networking equipment
 
 ### Basic networking
 You can run a scrimmage or offseason event with any off-the-shelf WiFi router; all robots will connect to the same SSID and all driver stations on the same wired network, instead of being isolated to their own virtual networks as is the case at an official event. Follow these basic steps:
-1. Configure the router to assign DCHP addresses in the 10.0.100.x range, with a subnet mask of 255.255.255.0.
+1. Configure the router to assign DHCP addresses in the 10.0.100.x range, with a subnet mask of 255.255.255.0.
 1. Configure any SSID and WPA key on the router, and connect all driver stations to Ethernet ports on the same physical network.
 1. Read [this guide from WPI](https://docs.wpilib.org/en/stable/docs/software/driverstation/programming-radios-for-fms-offseason.html) on how to set up the FRC Radio Configuration Utility to program robot radios at such an event.
 1. Ensure the Cheesy Arena server is configured to have a static IP address of 10.0.100.5.
