@@ -31,7 +31,7 @@ While only the Linksys AP model noted above is known to work well with the Open 
 _Note: if the AP doesn't boot, don't panic.  The AP keeps a backup image of the factory firmware/previous working.  You can reset it by:  turning the AP off.  Then turn it on and wait 3 seconds, then turn it off.  Do this 3 times in a row.  Then turn it on for the 4th time and the AP will boot off the other firmware._
 
 #### Switch setup
-1. Replace the switch configuration with [switch_config.txt](https://github.com/Team254/cheesy-arena/blob/master/switch_config.txt)
+1. Replace the switch startup configuration with [switch_config.txt](https://github.com/Team254/cheesy-arena/blob/master/switch_config.txt)
 
 _I have a mostly working version of a config file for a Cisco 3850 48 port.  Once I figure out the last issue (Internet uplink) I will share it.  If you need it ASAP feel free to message me on CD (hollisms).  The robot part is all working and I'm bridging out to the Internet from the FMS until I have time to go back and find my mistake._
 
