@@ -12,7 +12,7 @@ _Note: chances are your WiFi router/AP won’t have enough ports to connect ever
 
 ### Advanced networking
 Two specific pieces of networking equipment are needed to implement the setup described in [Advanced Networking Concepts](Advanced-Networking-Concepts):
-* A Linksys WRT1900ACS access point
+* A Vivid-Hosting VH-113 access point (supported in 2024+) or Linksys WRT1900ACS access point (not supported starting in 2025)
 * A Cisco Catalyst 3500-series Layer 3 managed switch (Chezy Champs uses the WS-3560G-48TS-E)
 
 The access point is readily available from multiple vendors, and the switch is end-of-lifed and can be obtained relatively inexpensively from sources such as eBay.
@@ -21,7 +21,7 @@ While only the Linksys AP model noted above is known to work well with the Open 
 
 #### Access point setup
 1. Flash the AP firmware with the [VLAN variant of OpenWRT](https://usfirst.collab.net/sf/frs/do/viewRelease/projects.offseasonfms/frs.2017_fms_offseason.2017_linksys_ap_image_with_vlan) provided by FIRST
-1. Replace the AP configuration with [access_point_config.tar.gz](https://github.com/Team254/cheesy-arena/blob/master/access_point_config.tar.gz)
+1. _**NEW IN 2024**_: Install the HTTP API on the AP by following the instructions at https://github.com/patfair/frc-radio-api.
 
 #### Alternative Access point setup
 (Because I wasn't able to get the above to work.)
