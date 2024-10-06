@@ -3,9 +3,8 @@ This page contains the default IP addresses, usernames, and passwords for all co
 Component|Location|IP Address|Username|Password
 ---|---|---|---|---
 Router|Road case|10.0.100.1|ubnt|ubnt
-Switch|Road case|10.0.100.2||1234Five
-Primary access point|Road case drawer|10.0.100.3|root|1234Five
-Spare access point||10.0.100.4|root|1234Five
+VH-113 access point|Not provided with Cheesy Arena|10.0.100.2||
+Switch|Road case|10.0.100.3||1234Five
 FMS|Road case|10.0.100.5||
 Admin network access point||10.0.100.6||1234Five
 Reserved for PLC maintenance||10.0.100.39||
