@@ -44,6 +44,9 @@ This page documents the settings on the `Setup -> Settings` page in Cheesy Arena
 ## PLC
 **PLC Address**: IP address of the PLC, which is in the main PLC cabinet located at the scoring table.
 
+## Team Signs
+**Team Sign ID**: Last two digits of the IP address of the Team Sign, shown on the team sign once it boots up.
+
 ## LEDs
 **Scale Controller Address**: IP address of the Advatek PixLite 4 MkII Rugged LED controller located at the Scale.
 
