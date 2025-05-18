@@ -46,6 +46,7 @@ This page documents the settings on the `Setup -> Settings` page in Cheesy Arena
 
 ## Team Signs
 **Team Sign ID**: Last two digits of the IP address of the Team Sign, shown on the team sign once it boots up.
+The Default IP list can be found here: https://github.com/Team254/cheesy-arena/wiki/Default-IP-Addresses-and-Credentials
 
 ## LEDs
 **Scale Controller Address**: IP address of the Advatek PixLite 4 MkII Rugged LED controller located at the Scale.
