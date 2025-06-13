@@ -11,7 +11,7 @@ You can run a scrimmage or offseason event with any off-the-shelf WiFi router; a
    - a gateway address of `10.0.100.3`
 1. You must assign the driver station:
    - a static IP address `10.xx.yy.5` 
-   - a subnet mask of `255.0.0.0` \
+   - a subnet mask of `255.0.0.0` 
    - a gateway address of `10.xx.yy.4`
 
    Detailed instructions are found [here](https://github.com/Team254/cheesy-arena/wiki/Configuring-Static-IPs-for-Teams).
