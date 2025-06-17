@@ -28,7 +28,7 @@ The access point is available from [WestCoast Products](https://wcproducts.com/p
 While only the Vivid-Hosting AP is known to work well with the Vivid-Hosting robot radios and this network model, for the switch equivalent results can most likely be obtained with other Cisco models and versions of IOS but not exactly the same. The important requirements for the switch are that it support VLANs and inter-VLAN (Layer 3) routing.
 
 #### Access point setup
-Update the access point's firmware to the latest version of the "Offseason AP" variant, available [here](https://frc-radio.vivid-hosting.net/access-points/fms-ap-firmware-releases).
+1. Update the access point's firmware to the latest version of the "Offseason AP" variant, available [here](https://frc-radio.vivid-hosting.net/access-points/fms-ap-firmware-releases).
 
 The access point should now be reachable at `10.0.100.2`. You can check its status page at http://10.0.100.2/configuration.
 
