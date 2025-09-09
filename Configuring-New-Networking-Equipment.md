@@ -23,7 +23,7 @@ Two specific pieces of networking equipment are needed to implement the setup de
 * A Vivid-Hosting VH-113 access point (or a VH-109 radio converted to AP mode by loading with the appropriate firmware as described [here](https://frc-radio.vivid-hosting.net/access-points/vh-109-to-vh-113-conversion))
 * A Cisco Catalyst 3500-series Layer 3 managed switch (Chezy Champs uses the WS-3560G-48TS-E)
 
-The access point is available from [WestCoast Products](https://wcproducts.com/products/frc-radio), and the switch is end-of-lifed and can be obtained relatively inexpensively from sources such as eBay.
+The access point is available from [WestCoast Products](https://wcproducts.com/products/frc-radio).
 
 While only the Vivid-Hosting AP is known to work well with the Vivid-Hosting robot radios and this network model, for the switch equivalent results can most likely be obtained with other Cisco models and versions of IOS but not exactly the same. The important requirements for the switch are that it support VLANs and inter-VLAN (Layer 3) routing.
 
