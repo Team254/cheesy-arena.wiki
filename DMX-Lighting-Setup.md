@@ -1,4 +1,4 @@
-Cheesy Arena has the ability to integrate with the DMX lighting hardware like those used at official FRC events.
+Cheesy Arena has the ability to integrate with DMX lighting hardware like what's used at official FRC events.
 
 ## Sourcing
 
