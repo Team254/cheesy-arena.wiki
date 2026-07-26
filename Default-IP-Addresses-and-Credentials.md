@@ -27,7 +27,8 @@ Cypress Team Sign Blue 2||10.0.100.56||
 Cypress Team Sign Blue 3||10.0.100.57||
 Cypress Team Sign Spare||10.0.100.58||
 Cypress Team Sign Spare||10.0.100.59||
-Meraki AP (Air Marshal)||10.0.100.60|Contact FTA|Contact FTA
+DMX Art-Net/sACN Node||10.0.100.60||
+Spare DMX Art-Net/sACN Node||10.0.100.68||
 Reserved||10.0.100.69||
 AJA HELO (A/V)|Road case|10.0.100.96||
 AV Computer|Road case|10.0.100.98||
