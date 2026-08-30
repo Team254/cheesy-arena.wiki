@@ -13,7 +13,7 @@ Set Protocol to _sACN_
 
 Set Frame Rate to _30HZ_
 
-Cheesy Arena supports both two universe and single universe configurations.
+Cheesy Arena supports both two universe and single universe configurations, this can be changed within the Cheesy Arena settings.
 
 If using two universes, set Port A to Universe 1 and Port B to Universe 2.
 
