@@ -1,3 +1,7 @@
+## This page describes the Cheesy Arena lighting setup for 2018.<br> For the current DMX LED Lighting configuration, see [DMX Lighting Setup](https://github.com/Team254/cheesy-arena/wiki/DMX-Lighting-Setup)
+
+<br>
+
 The 2018 Cheesy Arena field uses two different kinds of addressable LED systems: [Advatek Lighting](https://www.advateklights.com) LEDs for the Scale and Switches, and [Philips Color Kinetics](http://www.colorkinetics.com) LEDs for the Vaults. The official FRC field uses Philips LEDs throughout, but the Advatek ones are much less expensive (if also not as bright and less robust).
 
 ### Sourcing
